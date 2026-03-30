@@ -37,7 +37,7 @@ jobs:
           cache-to: type=gha,scope=frontend,mode=max
 
   test-backend:
-    name: Backend Tests
+    name: Run Backend Tests
     runs-on: ubuntu-latest
 
     services:
